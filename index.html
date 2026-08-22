@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tunahan Kılıçaslan — Network &amp; Cyber Security</title>
+<meta name="description" content="Tunahan Kılıçaslan — Yönetim Bilişim Sistemleri öğrencisi, Network ve Cyber Security üzerine öğrenen ve yazan bir portföy & blog sitesi." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+
+<a href="#main" class="sr-only">İçeriğe geç</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="#top" class="logo" aria-label="Anasayfa">
+      <span>TK</span>_<span class="cursor" aria-hidden="true"></span>
+    </a>
+
+    <nav class="nav" id="primaryNav">
+      <ul class="nav-list">
+        <li><a href="#top" class="is-active" data-nav>Anasayfa</a></li>
+        <li><a href="#hakkimda" data-nav>Hakkımda</a></li>
+        <li><a href="#odak" data-nav>Odak Alanları</a></li>
+        <li><a href="#deneyimler" data-nav>Deneyimler</a></li>
+        <li><a href="#yazilar" data-nav>Yazılar</a></li>
+        <li><a href="#iletisim" data-nav>İletişim</a></li>
+      </ul>
+      <a href="/tunahan_kilicaslan_CV.pdf" class="btn btn-primary nav-cta" download>CV İndir</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top">
+    <svg class="net-graph" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <line x1="60" y1="260" x2="230" y2="120" />
+      <line x1="230" y1="120" x2="430" y2="210" />
+      <line x1="230" y1="120" x2="150" y2="340" />
+      <line x1="430" y1="210" x2="500" y2="90" />
+      <line x1="150" y1="340" x2="340" y2="300" />
+      <line x1="430" y1="210" x2="340" y2="300" />
+
+      <circle class="node" cx="60" cy="260" r="6" />
+      <circle class="node" cx="230" cy="120" r="7" />
+      <circle class="node" cx="430" cy="210" r="6" />
+      <circle class="node" cx="150" cy="340" r="5" />
+      <circle class="node" cx="500" cy="90" r="5" />
+      <circle class="node" cx="340" cy="300" r="5" />
+
+      <circle class="packet p1" r="3" />
+      <circle class="packet p2" r="3" />
+      <circle class="packet p3" r="3" />
+    </svg>
+
+    <div class="container">
+      <div class="hero-content reveal">
+        <div class="hero-status"><span class="dot"></span> DURUM: Aktif öğrenim — CCNA hazırlığı</div>
+        <p class="hero-eyebrow mono">root@tunahan:~$ whoami</p>
+        <h1>Merhaba, ben <span class="accent">Tunahan Kılıçaslan</span></h1>
+        <p class="hero-role mono">// Network &amp; Security üzerine ilerleyen bir YBS öğrencisi</p>
+        <p class="hero-desc">Beykent Üniversitesi Yönetim Bilişim Sistemleri (Tam Burslu ) okuyorum . Belli bir süre <strong>frontend</strong>  ile ilgilendim. Şuan  asıl ilgi alanım olan  CCNA müfredatını takip edip Packet Tracer'da ağ topolojileri kuruyorum.</p>
+        <div class="hero-actions">
+          <a href="/tunahan_kilicaslan_CV.pdf" class="btn btn-primary" download>CV İndir</a>
+          <a href="#iletisim" class="btn btn-ghost">İletişime Geç</a>
+        </div>
+      </div>
+
+      <div class="terminal reveal">
+        <div class="terminal-bar">
+          <span class="tdot"></span><span class="tdot"></span><span class="tdot"></span>
+          <span class="tlabel mono">bash — tunahan@lab</span>
+        </div>
+        <div class="terminal-body">
+          <div class="line-cmd">
+            <span class="prompt">$</span> <span id="typedCmd"></span><span class="caret" id="typeCaret"></span>
+          </div>
+          <pre class="scan-result mono" id="scanResult">PORT     STATE  SERVICE
+22/tcp   <span class="open">open</span>   linux-cli
+443/tcp  <span class="open">open</span>   network-security
+2000/tcp <span class="open">open</span>   ccna-routing
+8021/tcp <span class="open">open</span>   subnetting
+9000/tcp <span class="open">open</span>   ybs-yonetim
+<span class="summary">✓ Tarama tamamlandı — 5/5 servis aktif.</span></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HAKKIMDA ================= -->
+  <section class="section" id="hakkimda">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <div class="avatar" aria-hidden="true">TK</div>
+          <h3>Tunahan Kılıçaslan</h3>
+          <p class="role mono">Network &amp; Cyber Security Meraklısı</p>
+          <dl class="about-facts">
+            <div><dt>Eğitim</dt><dd>Yönetim Bilişim Sistemleri</dd></div>
+            <div><dt>Odak</dt><dd>Network &amp; Cyber Security</dd></div>
+            <div><dt>Şu an öğreniyor</dt><dd>CCNA 200-301</dd></div>
+            <div><dt>Hedef</dt><dd>CCNA / Security+</dd></div>
+          </dl>
+        </div>
+
+        <div class="about-text reveal">
+          <p class="eyebrow mono">$ cat hakkimda.md</p>
+          <h2 class="about-heading">Yönetim ile teknik arasında, ağların derinliklerinde</h2>
+          <p>Yönetim Bilişim Sistemleri <strong>(YBS)</strong> okuyorum ve teknolojiye hem işletmelerin ihtiyaçları hem de sistemlerin çalışma mantığı üzerinden bakmayı seviyorum.</p>
+          <p>Bir süre full-stack web geliştirme ile ilgilendim ama zamanla ilgi alanım netleşti.  Şu anda odağımı tamamen kurumsal ağ yapılarının tasarımı, güvenliği ve yönetimine vermiş durumdayım. CCNA müfredatı paralelinde <strong>routing/switching</strong>  mimarilerini inceleyip Cisco Packet Tracer üzerinde lablar kuruyor; subnetting mimarilerinden altyapı güvenlik stratejilerine kadar teorik bilgiyi pratikle birleştiriyorum. Wireshark ve sanal laboratuvar ortamlarında paket analizleri ve altyapı simülasyonları gerçekleştiriyorum.</p>
+          <p>Hedef, kurumsal ağları planlayabilen, güvenli şekilde yapılandırabilen ve olası tehditlere karşı savunma stratejisi kurabilen bir Network Uzmanı  olmak. Bu yüzden teoriyi laboratuvar ortamında ( Packet Tracer, sanal makineler, Wireshark )uygulamaya özen gösteriyorum.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ODAK ALANLARI ================= -->
+  <section class="section" id="odak">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow mono">$ ls ~/odak-alanlari</p>
+        <h2>Odak Alanlarım</h2>
+        <p>Şu anda üzerinde çalıştığım, adım adım derinleştiğim konu başlıkları.</p>
+      </div>
+
+      <div class="focus-grid">
+        <div class="focus-card reveal">
+          <div class="focus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M7 11l10-4M7 13l10 4"/></svg>
+          </div>
+          <h3>Network Temelleri</h3>
+          <p>TCP/IP, OSI modeli, routing ve switching mantığını temelden inşa ediyorum.</p>
+        </div>
+
+        <div class="focus-card reveal">
+          <div class="focus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="7" rx="1.5"/><path d="M7 9V6.5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2V9M7 19v-3M12 19v-3M17 19v-3"/></svg>
+          </div>
+          <h3>CCNA Yolculuğu</h3>
+          <p>Cisco Packet Tracer'da ağ topolojileri kurarak CCNA müfredatını adım adım takip ediyorum.</p>
+        </div>
+
+        <div class="focus-card reveal">
+          <div class="focus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          </div>
+          <h3>Subnetting &amp; IP Planlama</h3>
+          <p>CIDR ve VLSM ile subnet hesaplamalarını hızlı ve hatasız yapabilmeyi hedefliyorum.</p>
+        </div>
+
+        <div class="focus-card reveal">
+          <div class="focus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg>
+          </div>
+          <h3>Siber Güvenlik Temelleri</h3>
+          <p>Tehdit türlerini, güvenlik açığı kavramlarını ve temel savunma prensiplerini öğreniyorum.</p>
+        </div>
+
+        <div class="focus-card reveal">
+          <div class="focus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="1.6"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="15.5" r="1.3"/></svg>
+          </div>
+          <h3>Ağ Güvenliği</h3>
+          <p>Firewall, VPN ve IDS/IPS gibi yapıların kurumsal ağlardaki rolünü inceliyorum.</p>
+        </div>
+
+        <div class="focus-card reveal">
+          <div class="focus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>
+          </div>
+          <h3>Frontend Web Development</h3>
+          <p>İlgi alanlarıma yönelik web siteleri tasarlıyorum.</p>
+        </div>
+      </div>
+
+      <div class="mini-head reveal">
+        <p class="eyebrow mono">$ pip list --tools</p>
+        <h3>Araçlar &amp; Teknolojiler</h3>
+      </div>
+      <div class="badge-cloud reveal">
+        <span class="badge-pill">CCNA</span>
+        <span class="badge-pill">Subnetting</span>
+        <span class="badge-pill">VLSM</span>
+        <span class="badge-pill">Cisco Packet Tracer</span>
+        <span class="badge-pill">Wireshark</span>
+        <span class="badge-pill">TCP/IP</span>
+        <span class="badge-pill">Routing (OSPF)</span>
+        <span class="badge-pill">VLAN</span>
+        <span class="badge-pill">Firewall</span>
+        <span class="badge-pill">VPN</span>
+        <span class="badge-pill">Linux</span>
+        <span class="badge-pill">Nmap</span>
+        <span class="badge-pill">Python (Scripting)</span>
+        <span class="badge-pill">CompTIA Security+ (Hazırlık)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DENEYİMLER ================= -->
+  <section class="section" id="deneyimler">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow mono">$ git log --oneline --author=tunahan</p>
+        <h2>Deneyimlerim</h2>
+        <p>Erken yaşta kurumsal iş süreçlerine dahil olarak, bölümümün vizyonuna uygun şekilde Yönetim ve Bilişim süreçlerini bütünsel bir bakış açısıyla ele aldım.  Saha tecrübemi modern ağ ve BT altyapı süreçleriyle bütünleştirmeye çalışıyorum. </p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item is-current reveal">
+          <div class="timeline-marker">
+            <div class="timeline-logo-wrap">
+              <img src="https://t-gate.co/wp-content/uploads/2024/03/telcoset-logo-1-1-1.png" alt="Telcoset logosu" loading="lazy" />
+            </div>
+            <span class="timeline-dot-live" aria-hidden="true"></span>
+          </div>
+
+          <div class="timeline-card">
+            
+            <div class="timeline-head">
+              <h3>Network Intern</h3>
+              <p class="timeline-company mono">Telcoset · Stajyer</p>
+            </div>
+            <div class="timeline-meta mono">
+              <span>Temmuz 2026 - Ağustos 2026</span>
+              <span class="dot-sep"></span>
+              <span>İstanbul, Türkiye (Hibrit)</span>
+            </div>
+            <p class="timeline-desc">Kurumsal ağ altyapıları, network routing/switching konfigürasyonları, ağ tasarımı ve Cisco (IOS) cihazlarının  yönetimi süreçlerinde aktif rol alma.</p>
+            <div class="timeline-skills">
+              <span class="badge-pill">Ağ Tasarımı</span>
+              <span class="badge-pill">Network Switches</span>
+              <span class="badge-pill">Routing</span>
+              <span class="badge-pill">Network Security</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-marker">
+            <div class="timeline-logo-wrap">
+              <img src="https://www.suratkargo.com.tr/assets/images/basinkiti/S%C3%BCrat%20Kargo%20-%20PNG.png" alt="Sürat Kargo logosu" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="timeline-card">
+            <div class="timeline-head">
+              <h3>Warehouse Operations Associate</h3>
+              <p class="timeline-company mono">Sürat Kargo · Tam zamanlı</p>
+            </div>
+            <div class="timeline-meta mono">
+              <span>Tem 2025 - Eyl 2025 </span>
+              <span class="dot-sep"></span>
+              <span>İstanbul, Türkiye (Ofisten)</span>
+            </div>
+            <p class="timeline-desc">Depo ve lojistik operasyonlarının yürütülmesi, gelen/giden kargo akışının takibi, barkod okuma ve sevkiyat süreçlerinin koordinasyonu.</p>
+            <div class="timeline-skills">
+              <span class="badge-pill">Sevkiyat</span>
+              <span class="badge-pill">Barkod Okuma</span>
+              <span class="badge-pill">Depo Yönetimi</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-marker">
+            <div class="timeline-logo-wrap">
+              <img src="https://dincerlogistics.com/wp-content/uploads/2024/07/dincer-logo.png" alt="Dinçer Logistics logosu" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="timeline-card">
+            <div class="timeline-head">
+              <h3>RF Scanner &amp; Warehouse Associate</h3>
+              <p class="timeline-company mono">Dinçer Logistics · Tam zamanlı</p>
+            </div>
+            <div class="timeline-meta mono">
+              <span>Haz 2024 - Eyl 2024</span>
+              <span class="dot-sep"></span>
+              <span>İstanbul, Türkiye (Ofisten)</span>
+            </div>
+            <p class="timeline-desc">RF tarayıcı (RF Scanner) kullanarak  ürün giriş-çıkış işlemlerinin gerçekleştirilmesi, stok kontrollerinin yapılması/bildirilmesi , envanter doğruluğunun sağlanması ve barkodlu operasyonların takibi.</p>
+            <div class="timeline-skills">
+              <span class="badge-pill">RF Scanner</span>
+              <span class="badge-pill">Depo Operasyonları</span>
+              <span class="badge-pill">Barkod Sistemleri</span>
+              <span class="badge-pill">Lojistik</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= YAZILAR / BLOG ================= -->
+  <section class="section" id="yazilar">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow mono">$ ls ~/yazilar --sort=date</p>
+        <h2>Yazılarım</h2>
+   
+      </div>
+
+      <div class="blog-filters reveal" role="group" aria-label="Kategoriye göre filtrele">
+        <button class="filter-btn is-active" data-filter="all" type="button">Tümü</button>
+        <button class="filter-btn" data-filter="network" type="button">Network &amp; Security</button>
+        <button class="filter-btn" data-filter="egitim" type="button">Üniversite &amp; Eğitim</button>
+        <button class="filter-btn" data-filter="staj" type="button">Staj</button>
+      </div>
+
+      <div class="blog-grid" id="blogGrid">
+        <article class="blog-card reveal" data-category="egitim">
+          <span class="tag tag--cyan"> Üniversite &amp Eğitim  </span>
+          <h3>YBS Yazılır mı? İşte Bölümü Bitirmeden Dürüst Düşüncelerim</h3>
+          <p>YBS’nin gerçekten beklentileri karşılayıp karşılamadığını ve seni nelerin beklediğini açıkca anlatıyorum.</p>
+          <div class="blog-meta"><span>26 Temmuz 2026</span><span> 4 dk okuma</span></div>
+          <a href="blog-detail.html?yazi=1" class="blog-read">Devamını Oku
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        <article class="blog-card reveal" data-category="egitim">
+          <span class="tag tag--cyan">Üniversite &amp Eğitim</span>
+          <h3>YBS için Üniversite Tercihi</h3>
+          <p>Okul tanıtımlarında göremeyeceğiniz kişisel deneyimlerime dayanan değenlerdirmelerim.</p>
+          <div class="blog-meta"><span>10 Ağustos 2026</span><span> 8 dk okuma</span></div>
+          <a href="blog-detail.html?yazi=2" class="blog-read">Devamını Oku
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        <article class="blog-card reveal" data-category="dusunceler">
+          <span class="tag tag--violet">Staj </span>
+          <h3>Torpilsiz Staj Bulmak Neden Bu Kadar Zor?</h3>
+          <p>Staj arama sürecine ilişkin deneyimlerime dayanan değerlendirmelerim.</p>
+          <div class="blog-meta"><span>15 Ağustos 2026</span><span>... dk okuma</span></div>
+          <a href="blog-detail.html?yazi=3" class="blog-read">Devamını Oku
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= İLETİŞİM ================= -->
+  <section class="section" id="iletisim">
+    <div class="container">
+      <div class="contact-panel reveal">
+        <div class="contact-copy">
+          <p class="eyebrow mono">$ mail -s "merhaba" tunahan</p>
+          <h2>İletişime Geçelim</h2>
+          <p>Network, siber güvenlik ya da YBS üzerine konuşmak, staj/iş birliği önermek ya da sadece merhaba demek istersen.</p>
+          <a href="/tunahan_kilicaslan_CV.pdf" class="btn btn-primary" download>CV İndir</a>
+        </div>
+
+        <div class="contact-list">
+          <a href="mailto:tunahankilicaslan53@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+           tunahankilicaslan53@gmail.com
+          </a>
+          <a href="https://www.linkedin.com/in/tunahan-kılıçaslan-072234276/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M5 20c0-3 3-5 7-5s7 2 7 5"/></svg>
+            linkedin.com/tunahankilicaslan
+          </a>
+          <a href="https://github.com/tunahankilicaslan53" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 6l-2 12"/></svg>
+            github.com/tunahankilicaslan
+          </a>
+          <a href="https://www.instagram.com/5334tuna?igsh=MWlpbnA3MnhoYmxxNA==" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            instagram.com/5334tuna
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <a href="#top" class="logo" aria-label="Anasayfa"><span>TK</span>_<span class="cursor" aria-hidden="true"></span></a>
+        <p class="footer-tag">Network &amp; Cyber Security öğrenirken not aldığım, YBS bakış açımı kaybetmeden ilerlediğim kişisel bir alan.</p>
+      </div>
+      <div class="footer-social">
+        <a href="mailto:tunahankilicaslan53@gmail.com" aria-label="E-posta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/tunahan-kılıçaslan-072234276/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M5 20c0-3 3-5 7-5s7 2 7 5"/></svg>
+        </a>
+        <a href="https://github.com/tunahankilicaslan53" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 6l-2 12"/></svg>
+        </a>
+      </div>
+      <p class="footer-copy">© 2026 Tunahan Kılıçaslan — bu site sürekli güncellenen kişisel bir laboratuvar defteridir.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* ---- Mobil menü ---- */
+    var toggle = document.getElementById('navToggle');
+    var nav = document.getElementById('primaryNav');
+
+    function closeNav() {
+      nav.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      document.body.classList.remove('nav-open');
+    }
+
+    function openNav() {
+      nav.classList.add('is-open');
+      toggle.setAttribute('aria-expanded', 'true');
+      document.body.classList.add('nav-open');
+    }
+
+    if (toggle && nav) {
+      toggle.addEventListener('click', function () {
+        var isOpen = nav.classList.contains('is-open');
+        isOpen ? closeNav() : openNav();
+      });
+
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeNav);
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeNav();
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!nav.classList.contains('is-open')) return;
+        if (nav.contains(e.target) || toggle.contains(e.target)) return;
+        closeNav();
+      });
+    }
+
+    /* ---- Scroll'da aktif menü öğesi ---- */
+    var navLinks = document.querySelectorAll('[data-nav]');
+    var sections = [];
+    navLinks.forEach(function (link) {
+      var id = link.getAttribute('href');
+      var el = document.querySelector(id);
+      if (el) sections.push({ id: id, el: el, link: link });
+    });
+
+    if (sections.length && 'IntersectionObserver' in window) {
+      var navObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          var match = sections.find(function (s) { return s.el === entry.target; });
+          if (!match) return;
+          if (entry.isIntersecting) {
+            navLinks.forEach(function (l) { l.classList.remove('is-active'); });
+            match.link.classList.add('is-active');
+          }
+        });
+      }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+
+      sections.forEach(function (s) { navObserver.observe(s.el); });
+    }
+
+    /* ---- Scroll'da görünürlük (reveal) ---- */
+    var revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+
+      revealEls.forEach(function (el) { revealObserver.observe(el); });
+    } else {
+      revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+    }
+
+    /* ---- Terminal yazma efekti ---- */
+    var typedEl = document.getElementById('typedCmd');
+    var caretEl = document.getElementById('typeCaret');
+    var scanEl = document.getElementById('scanResult');
+    var scanText = 'nmap -sV tunahan.dev';
+
+    function revealScan() {
+      if (scanEl) scanEl.classList.add('is-visible');
+      if (caretEl) caretEl.style.display = 'none';
+    }
+
+    if (typedEl) {
+      if (reduceMotion) {
+        typedEl.textContent = scanText;
+        revealScan();
+      } else {
+        var i = 0;
+        (function typeChar() {
+          if (i <= scanText.length) {
+            typedEl.textContent = scanText.slice(0, i);
+            i++;
+            setTimeout(typeChar, 55);
+          } else {
+            setTimeout(revealScan, 350);
+          }
+        })();
+      }
+    }
+
+    /* ---- Blog kategori filtresi ---- */
+    var filterBtns = document.querySelectorAll('.filter-btn');
+    var blogCards = document.querySelectorAll('#blogGrid .blog-card');
+
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        filterBtns.forEach(function (b) { b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+        var filter = btn.getAttribute('data-filter');
+
+        blogCards.forEach(function (card) {
+          var show = filter === 'all' || card.getAttribute('data-category') === filter;
+          card.style.display = show ? '' : 'none';
+        });
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

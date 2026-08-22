@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>YBS Yazılır mı? İşte Bölümü Bitirmeden Dürüst Düşüncelerim — Tunahan Kılıçaslan</title>
+<meta name="description" content="Subnet maskeleri ve CIDR mantığını nasıl kavradığımı anlattığım kişisel bir yazı." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+
+<a href="#main" class="sr-only">İçeriğe geç</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="Anasayfa">
+      <span>TK</span>_<span class="cursor" aria-hidden="true"></span>
+    </a>
+
+    <nav class="nav" id="primaryNav">
+      <ul class="nav-list">
+        <li><a href="index.html">Anasayfa</a></li>
+        <li><a href="index.html#hakkimda">Hakkımda</a></li>
+        <li><a href="index.html#odak">Odak Alanları</a></li>
+        <li><a href="index.html#projeler">Projeler</a></li>
+        <li><a href="index.html#yazilar" class="is-active">Yazılar</a></li>
+        <li><a href="index.html#iletisim">İletişim</a></li>
+      </ul>
+      <a href="/tunahan_kilicaslan_CV.pdf" class="btn btn-primary nav-cta" download>CV İndir</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= MAKALE BAŞLIĞI ================= -->
+<header class="article-header">
+  <div class="container">
+    <a href="index.html#yazilar" class="back-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      Tüm yazılara dön
+    </a>
+
+    <!-- id="headerTag" ekledik -->
+    <span class="tag tag--cyan" id="headerTag">Network &amp; Security</span>
+    
+    <!-- id="headerTitle" ekledik -->
+    <h1 id="headerTitle">YBS Yazılır mı? İşte Bölümü Bitirmeden Dürüst Düşüncelerim</h1>
+
+    <div class="article-meta mono">
+      <span>Tunahan Kılıçaslan</span>
+      <span class="dot-sep"></span>
+      <!-- id="headerDate" ekledik -->
+      <span id="headerDate">12 Temmuz 2026</span>
+      <span class="dot-sep"></span>
+      <!-- id="headerReadTime" ekledik -->
+      <span id="headerReadTime">6 dk okuma</span>
+    </div>
+
+    <!-- id="headerLead" ekledik -->
+    <p class="article-lead" id="headerLead">Şunu unutmayınki ben bu konuda uzman/bilirkişi değilim...</p>
+  </div>
+</header>
+
+  <!-- ================= MAKALE GÖVDESİ ================= -->
+  <div class="article-body">
+    <div class="container">
+      <div class="article-layout">
+
+        <article class="prose">
+          <div class="blog-single" id="yazi1">
+          <h2>YBS Okunur mu ?</h2> <br>
+          <p>Kısa cevap : <strong>Okunur</strong>. Eğer önceden belirlediğiniz  niş bir alan yoksa  eşit ağırlıkda seçebileceğiniz bölümler zaten bir hayli kısıtlı. Bana göre Hukuk ve YBS hala tepede ea için. Sıralamanız <strong>Devlet Üniversitelerinde</strong> hukuk okumaya yetmiyorsa YBS daha da öne geçiyor. 4 yıl özel okullara yığınla para yığıp karşılığında tam olarak ne olacağı belli olmayan bir garabete sürüklenmektense ( üstelik yıllarca bunun için para ödeyip) daha az maliyetle (özellikle de aynı şehirde okuyacaksanız nerdeyse 0 maliyetle ) ybs tercih etmek daha mantıklı olabilir. <br><br> İki bölümde de iş arama sürecinde epey sıkıntı çekebilirsiniz bu tamamıyla size ve biraz da şansınıza bağlı. Fakat başta da belirttiğim gibi sıralamanız ancak özel okulda ücretli hukuk okumaya yetiyorsa maliyet ve rahatlık açısından ybs seçmeniz daha mantıklı bir yol olabilir. <strong>Maddi durumu iyi olan</strong>  ve okulun maliyet hesabını düşünmesine gerek olmayan  arkadaşlar için bu anlattıklarımın önemi olmadığını söylememe gerek yoktur diye düşünüyorum.</p>
+
+          <h2>YBS Okursam İş Bulur muyum ? İşsiz kalır mıyım ?</h2> <br>
+          <p>Çok klasik bir geyik var ya hani : <strong>"Kendini geliştircen abi "</strong> mevzusu. Üzülerek söylüyorum ki <strong>%100 </strong>doğru. Kendini geliştirmek demek derslere çalışıp yüksek not almak asla değil. 3. sınıfı bitirdiğimde ortalamam 3.62'ye dayanmıştı. Ama bazı mülakatlara girdiğimde ne kadar geride kaldığımı ve hiçbirşey bilmediğimi fark ediyordum. Programlama derslerinden 100 ile geçebilirsiniz. Ama gerçek hayatta sizden basit bir fonksiyon yazmanız istendiğinde ya da minik bir problem çözmeniz beklendiğinde klavyede herhangi bir tuşa bile basamadan donakalmamak için öğrendiğiniz şeylerin okul dışında kesinlikle üstüne gitmeniz , çalışmanız gerek. <br><br> Okulda <strong>3 </strong> saatte anlatılan bir C dersindeki bilgileri youtube'da herhangi bir türkçe kaynaktan öğrenmeniz <strong>20 </strong> dk. Aradaki fark uçurum. Dolayısıyla işsiz kalıp kalmamak büyük olasıkla sizin elinizde. Okul dışında herhangi bir alanda ne kadar emek harcarsanız okul bittiğinde şansınız o kadar yüksek olacaktır.   </p>
+
+</div>
+ 
+<div class="blog-single" id="yazi-2">
+          <h1 >Okul Önemli mi ?</h2> <br>
+          <p>Okul seçimi konusunu 2 açıdan ele alıyorum. <strong>Sosyal</strong> olarak ve <strong>bölüm</strong> bazında.</p> 
+
+    <h2><em>Sosyal Anlamda Okul Seçimi Yapmak</em> </h2><br>      
+     
+<p>Sosyal açıdan ele alırsak  seçeceğiniz okul çok önemli. Okulun kampüsü,  çevresi , insan kalitesi , evinize olan uzaklığı 4 yıl boyunca okula ve bölüme duyduğunuz saygı ve sevgiyi şekillendirecek. Örneğin okul size çok uzaksa , sosyal alanları (arkadaşlarınızla vakit geçirebileceğiniz, eğlenebileceğiniz yerler) çok azsa veya hiç yoksa bir zaman sonra derslere gitmek istemeyeceksiniz , bölümünüze duyduğunuz ilgi azalacak ve bunların sonucu olarak kendi kaliteniz her anlamda düşecek. <br><br> Bakın, size şu an ülke sınırları içerisinde her anlamda en kötü okullardan birinin kampüsünü gösterdiğimi ve sizin de bu okulun gerçekte ne kadar kötü olduğundan haberiniz olmadığını düşünün. Üstelik üniversiteye başlayacağınız için heyecanlısınız ve internette gördüğünüz her şey size olduğundan biraz daha güzel geliyor. Kampüsün fotoğraflarında iki tane cafe görüyorsunuz. "Vay be, okulda iki tane cafe varmış." diyorsunuz. Hatta bunu okulun sosyal imkanları arasında sayıyorsunuz.
+Sonra okula gidiyorsunuz ve o iki cafenin, küçücük bir kampüsün içerisinde yan yana duran iki tane dümenden cafe olduğunu görüyorsunuz. Kampüsün tamamını gezmeniz de zaten 10 dakikanızı almıyor. Benim anlatmak istediğim tam olarak bu. <br> <br> <strong><em> Okulu sosyal açıdan değerlendirmek için şunları göz önünde bulundurun: </em></strong>
+  <ul> <br>
+            <li>Okul seçerken kampüsün ne kadar büyük olduğuna bakın. Kampüsün içinde bilardo, yüzme salonu, spor kompleksi gibi imkanlar var mı ? Okul bunları ulaşılabilir kılıyor mu yoksa sadece gösteriş için mi var buna dikkat edin. </li>
+            <li>Okulun ikamet edeceğiniz yere ne kadar uzaklıkta olduğuna kesinlikle dikkat edin. 2 3 saat yol çekerim bir şey olmaz demeyin. Okul başlayınca o iş öyle olmuyor. Yapılan tüm etkinliklere uzak kalırsınız. Okul, merkezi yerlere  uzaksa doğru dürüst etkinlik de yapılmaz zaten  buna da dikkat edin. Konum önemli.</li>
+            <li>Tam burslu olarak vakıf üniversitelerinde okuyacaksanız sizin sıralamanızla ücretli girenlerin sıralaması arasında uçurum olacağını ve bu insanlarla aynı sıralarda yıllar geçireceğinizi unutmayın. Bu sıralama farkının olabildiğince makul olmasına dikkat edin. (bizim okul gibi %50 burslu 1 milyon , tam burslu 70k sıralama olmasın mesela) </li>
+            <li>Devlet/vakıf üniversitesi tercihinde çok iyi bir vakıf değilse ( ki genelde çok iyi olmazlar) ben genelde devlet olmasından yanayım. Tabi bu benim vakıfta edindiğim kötü tecrübelerle de alakalı olabilir. ( Bu da başka bir videonun konusu.) </li>
+          </ul>  </p> <br>
+
+          <h2> <em>Bölüm Bazında Okul Seçimi Yapmak</em></h2>
+          <br>
+          <p> Biliyorsunuz ki YBS işletme-yazılım derslerinin mixlendiği bir bölüm. Bölüm programı bazı okullarda işletme ağırlıyken bazılarında yazılım ağırlıklı diyebiliriz. Okul tercihini yapmadan önce bunun gerçekten önemli olduğunu düşünmüştüm. Şimdi ise net bir şekilde hiçbir öneminin olmadığını düşünüyorum.  Sebebi şu : <br><br>Okulda fazladan göreceğiniz 2-3 programlama dersi sizi daha iyi bir yazılımcı yapmayacak. ( Bu arada  bizim okulun ders programı diğer okullara kıyasla çok daha fazla yazılım ağırlıklı olduğu halde bunu söylüyorum.) Mesela  Web tabanlı programlama dersi alacağınızı varsayalım. Yarım dönem boyunca bu dersten alacağınız tüm bilgiler  youtube'da (udemy vs. bile demiyorum) herhangi bir kanalın Web geliştirme serisinden izleyeceğiniz 2-3 video ile eşit olacak.  Bu alacağınız diğer dersler için de geçerli. Aslında burda konu üniversite okumanın prestij dışında ne kadar gereksiz olduğuna doğru gidiyor ama oralara girmeyeceğim. <br><br> Şu ana kadar okulda 5 farklı dilin dersini aldık(Phyton,C,C#,JS,HTML-CSS) ama içlerinde cidden bir şeyler öğrendiğimi hissetiğim tek dil C# oldu. Sebebi ise ilk defa bir hocamızın <strong>"anlatıp geçerim"</strong> modundan çıkıp bizden proje yapmamızı istemesi ve her derste aktif olarak labdaki pcleri kullanmamız konusunda teşvik etmesiydi. Dolayısıyla okuyacağınız okuldaki hocaların ders anlatma biçimleri gerçekten çok önemli. <br> <br> Aynı programlama dilini iki farklı üniversitede, hatta aynı üniversitede iki farklı hocadan aldığınızda bile birbirinden tamamen farklı deneyimler yaşayabilirsiniz. Bir hoca slaytları açıp konuyu anlatır, birkaç örnek kod yazar ve dönem sonunda sınav yapar. Başka bir hoca ise aynı konuları anlatırken sizden proje geliştirmenizi, labda kod yazmanızı ve öğrendiğiniz şeyleri kullanmanızı ister. <br> <br> <strong><em>Ben olsam bundan sonra okul araştırırken şu soruları daha fazla önemserdim:  </em></strong>
+            <ul> <br>
+              <li>Dersler uygulamalı mı?</li>
+              <li>Öğrencilerden proje yapmaları isteniyor mu?</li>
+              <li>Hocalar gerçekten ders içerisinde kod yazdırıyor mu?</li>
+              <li>Öğrencilerin yaptığı projeler, kulüpler veya yarışmalar var mı?</li>
+              <li>Bölümde öğrencilerin kendi başına bir şeyler üretmesini teşvik eden bir kültür var mı?</li>
+            </ul> <br>  <em>Tabi bunları öğrenebilmeniz için okulun YBS bölümünde okuyan öğrencileriyle direkt iletişim kurmanız gerekecekir. Bunun için bölümün instagramdaki klüp sayfasına vs. ulaşmayı deneyebilirsiniz. </em> 
+         </p>
+</div>
+<div class="blog-single" id="yazi-3">
+          
+          <blockquote> <em>“ İlan herkese açık olabilir. Süreç o kadar da açık değil. ”</em></blockquote> <br><br>
+
+            <p> <em>Staj aramaya ilk başladığımda sürecin bu kadar zorlayıcı olacağını açıkçası tahmin etmemiştim. CV hazırlayıp ilanlara başvurmanın, birkaç görüşmeye girmenin ve sonunda bir yerden kabul almanın yeterli olacağını düşünüyordum. Fakat süreç ilerledikçe işlerin pek de düşündüğüm gibi yürümediğini gördüm. Başvurduğunuz ilan sayısı arttıkça, aldığınız retler de artıyor. Bir yandan onlarca ilana başvuruyor, bir yandan CV'nizi geliştiriyor, bir yandan da neden geri dönüş alamadığınızı anlamaya çalışıyorsunuz. Özellikle herhangi bir bağlantınız, referansınız veya sizi bir yerlere yönlendirecek bir tanıdığınız yoksa, staj bulmak gerçekten sabrınızı sınayan bir sürece dönüşüyor. </em>
+            
+            <br> <br> <h3> Liyakat vs. Referans: Çevremde Gördüğüm Tablo </h3> <br> <p>Öyle ki bir noktadan sonra kendi çevreme bakıp şunu fark ettim: Tanıdığım arkadaşlarımın hiçbirinin stajını  kendi başına bulduğunu görmedim. Kimi bir tanıdığı sayesinde bir şirkete yönlendirildi, kimi ailesinin veya çevresinin bağlantısını kullandı, kimi de daha önce tanıştığı birinin referansıyla sürece dahil oldu. Daha sonra işyerinde tanıştığım insanlara baktığımda da aynı durumla karşılaştım. <br><br> 
+
+            Bence asıl düşündürücü olan, bunun artık birkaç istisnadan ibaret olmaması. Bir anlamda, Türkiyedeki özel sektörler, modern bir iş piyasası anlayışından ziyade daha çok kabilecilik anlayışının hâkim olduğu bir düzene dönüşüyor. Kamudaki durumlar zaten malumunuz. İşin içine özel sektörler de dahil olup böyle çağ dışı bir anlayışla işe alım süreçlerini yönettiklerini fark ettiğinizde ise sabır taşınız çatlıyor.</p>
+            
+<br><br> 
+
+<h3>Kurumsal Yapılarda "Kabilecilik" Anlayışı</h3> <br>
+ <p>Bunu söylerken aklıma gelen, bizzat çevremden gördüğüm  örnekler de var. Sadece bir tanesini anlatacağım. Kurumsal ve oldukça bilinen bir bankada, üst düzey bir pozisyonda çalışan bir aile bireyinin ardından, aynı aileden <strong>iki</strong> kişinin daha hiçbirimizin ulaşamayacağı kadar kolay bir şekilde kuruma dahil olduğunu gördüm.  Yani aileden bir kişinin bu kurumda yönetici pozisyonunda çalışması diğer iki bireyin de emeksiz ve zahmetsiz bir şekilde aynı kurumda işe girmesi için yeterli olabiliyor. Ve bu durum sadece birkaç kişinin staj veya iş bulmasını kolaylaştıran masum bir “tanıdık desteği” olmaktan çıkıyor. Zamanla bir kültüre dönüşüyor. İnsanlar daha öğrenciyken bile <strong>“Nerede staj yapabilirim?” </strong>sorusundan önce  <strong>“Kimi tanıyorum?”</strong> diye düşünmeye başlıyor. İşte bunun adı <strong>kabilecilik</strong>. İşin en tehlikeli tarafı da bu. <br><br> Bir sistem içerisinde başarılı olmanın yolu yetkinlikten çok bağlantılardan geçiyorsa, bir süre sonra insanlar da o sisteme uyum sağlamaya başlıyor, torpil aramak istisna olmaktan çıkıp normalleşiyor.</p> <br><br>
+
+ <h3>Referans Sistemi Nasıl Olmalı?</h3> <br>
+ <p>Doğruya doğru, insanların referans araması tamamıyla ortadan kaldırılabilecek bir şey değil. İnsanlar tanıdıkları insanlara güveniyor, bir şirkette çalışan birinin başka birini önermesi de tek başına yanlış bir şey değil. Sorun, referansın başvuruya erişim sağlayan bir araç olmaktan çıkıp işe alım kriterine dönüşmesiyle başlıyor. Kurumsal bir şirketin burada yapması gereken şey referansı tamamen yasaklamak değil, referansın etkisini sınırlandırmak. <br> <br> Mesela bir çalışan bir adayı önerebilir, ancak bu aday diğer başvuranlardan farklı bir değerlendirme sürecine tabi tutulmamalı. Referans, CV'nin insan kaynaklarının önüne ulaşmasını sağlayabilir; fakat kişinin mülakata girip girmeyeceğini, işe alınıp alınmayacağını veya diğer adayların önüne geçip geçmeyeceğini tek başına belirlememeli. <br> <br> <strong> <em>Çünkü aksi durumda sistem zamanla kendi kendini beslemeye başlıyor. İşe giren kişi, bir sonraki kişiyi getiriyor; o kişi de başka birini getiriyor. Bir süre sonra şirketin ilanları herkese açık olsa bile, asıl işe alım ağı şirket çalışanlarının çevresinde oluşuyor.</em></strong>
+
+
+
+ </p>
+
+</p>
+
+          
+          
+          </div>
+        </article>
+
+        <aside class="article-aside">
+          <div class="aside-box">
+            <h4>İçindekiler</h4>
+            <ul class="toc-list">
+              <li><a href="#baslangic">Nereden Başladım</a></li>
+              <li><a href="#cidr-mantigi">CIDR Mantığını Çözmek</a></li>
+              <li><a href="#ne-degisti">Bu Süreçte Ne Değişti</a></li>
+            </ul>
+          </div>
+
+          <div class="aside-box author-box">
+            <div class="avatar" aria-hidden="true">TK</div>
+            <div>
+              <strong>Tunahan Kılıçaslan</strong>
+              <span>YBS Öğrencisi</span>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= İLGİLİ YAZILAR ================= -->
+  <section class="related-posts">
+    <div class="container">
+      <h3>Diğer Yazılar</h3>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <span class="tag tag--amber">Üniversite &amp; Eğitim</span>
+          <h3>YBS Yazılır mı? İşte Bölümü Bitirmeden Dürüst Düşüncelerim</h3>
+          <p>YBS hakkında bölüm tanıtımlarında pek göremeyeceğiniz, tamamen kendi deneyimlerim ve düşüncelerim üzerinden bir değerlendirme.</p>
+          <div class="blog-meta"><span>28 Haz 2026</span><span>5 dk okuma</span></div>
+          <a href="blog-detail.html?yazi=1" class="blog-read">Devamını Oku
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        <article class="blog-card">
+          <span class="tag tag--violet">Düşünceler</span>
+          <h3> YBS için Okul Seçimi<h3>
+          <p>YBS için okul seçerken nelere dikkat etmen gerektiğine dair tavsiyelerim.</p>
+          <div class="blog-meta"><span>15 Haz 2026</span><span>4 dk okuma</span></div>
+          <a href="blog-detail.html?yazi=2" class="blog-read">Devamını Oku
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <a href="index.html" class="logo" aria-label="Anasayfa"><span>TK</span>_<span class="cursor" aria-hidden="true"></span></a>
+        <p class="footer-tag">Network &amp; Cyber Security öğrenirken not aldığım, YBS bakış açımı kaybetmeden ilerlediğim kişisel bir alan.</p>
+      </div>
+      <div class="footer-social">
+        <a href="mailto:tunahan@example.com" aria-label="E-posta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/tunahankilicaslan" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M5 20c0-3 3-5 7-5s7 2 7 5"/></svg>
+        </a>
+        <a href="https://github.com/tunahankilicaslan" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 6l-2 12"/></svg>
+        </a>
+      </div>
+      <p class="footer-copy">© 2026 Tunahan Kılıçaslan — bu site sürekli güncellenen kişisel bir laboratuvar defteridir.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var toggle = document.getElementById('navToggle');
+    var nav = document.getElementById('primaryNav');
+
+    function closeNav() {
+      nav.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      document.body.classList.remove('nav-open');
+    }
+
+    function openNav() {
+      nav.classList.add('is-open');
+      toggle.setAttribute('aria-expanded', 'true');
+      document.body.classList.add('nav-open');
+    }
+
+    if (toggle && nav) {
+      toggle.addEventListener('click', function () {
+        nav.classList.contains('is-open') ? closeNav() : openNav();
+      });
+
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeNav);
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeNav();
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!nav.classList.contains('is-open')) return;
+        if (nav.contains(e.target) || toggle.contains(e.target)) return;
+        closeNav();
+      });
+    }
+  });
+</script>
+
+<!-- YENİ EKLENEN BLOG DİNAMİK İÇERİK SCRİPTİ -->
+<script>
+  function blogIceriginiYukle() {
+    // 1. Yazılara ait başlık, tarih, özet ve etiket bilgileri
+    const yaziBilgileri = {
+      '1': {
+        title: 'YBS Yazılır mı? İşte Bölümü Bitirmeden Dürüst Düşüncelerim',
+        tag: 'Network & Security',
+        tagClass: 'tag tag--cyan',
+        date: '12 Temmuz 2026',
+        readTime: '6 dk okuma',
+        lead: 'Şunu unutmayınki ben bu konuda uzman/bilirkişi değilim. Yalnızca bugüne kadar hem okul hayatında hem de staj/iş hayatından edindiğim tecrübe ve network ile kendi gözlemime dayalı görüşleri paylaşıyorum. İlerde fikirlerim değişirse burdaki soruların cevapları da güncellenecektir.'
+      },
+      '2': {
+        title: 'YBS için Üniversite Tercihi',
+        tag: 'Üniversite & Eğitim',
+        tagClass: 'tag tag--amber',
+        date: '28 Haziran 2026',
+        readTime: '5 dk okuma',
+        lead: 'Yönetim Bilişim Sistemleri okurken seçeceğiniz üniversitenin kampüs imkanları, konumu ve size katacağı sosyal çevre üzerine değerlendirmelerim.'
+      },
+      '3': {
+        title: 'Torpilsiz Staj Bulmak Neden Bu Kadar Zor ?',
+        tag: 'Düşünceler',
+        tagClass: 'tag tag--violet',
+        date: '15 Haziran 2026',
+        readTime: '4 dk okuma',
+        lead: 'Staj arama sürecine ilişkin deneyimlerime dayanan değerlendirmelerim.'
+      }
+    };
+
+    // 2. URL'den hangi yazının istendiğini öğren (?yazi=1 vb.)
+    const urlParams = new URLSearchParams(window.location.search);
+    const selectedYazi = urlParams.get('yazi') || '1';
+
+    // 3. Makale içeriğini göster/gizle
+    const tumYazilar = document.querySelectorAll('.blog-single');
+    tumYazilar.forEach(yazi => { yazi.style.display = 'none'; });
+
+    const hedefYazi = document.getElementById('yazi-' + selectedYazi);
+    if (hedefYazi) {
+      hedefYazi.style.display = 'block';
+    } else if (tumYazilar.length > 0) {
+      tumYazilar[0].style.display = 'block';
+    }
+
+    // 4. Üstteki başlık, tarih ve özet bilgilerini dinamik olarak değiştir
+    const bilgi = yaziBilgileri[selectedYazi] || yaziBilgileri['1'];
+    
+    const titleEl = document.getElementById('headerTitle');
+    const tagEl = document.getElementById('headerTag');
+    const dateEl = document.getElementById('headerDate');
+    const readTimeEl = document.getElementById('headerReadTime');
+    const leadEl = document.getElementById('headerLead');
+
+    if (titleEl) titleEl.textContent = bilgi.title;
+    if (tagEl) {
+      tagEl.textContent = bilgi.tag;
+      tagEl.className = bilgi.tagClass;
+    }
+    if (dateEl) dateEl.textContent = bilgi.date;
+    if (readTimeEl) readTimeEl.textContent = bilgi.readTime;
+    if (leadEl) leadEl.textContent = bilgi.lead;
+
+    // Sayfayı yumuşakça en üste kaydır
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // Sayfa ilk yüklendiğinde içeriği yükle
+  document.addEventListener('DOMContentLoaded', blogIceriginiYukle);
+
+  // Tarayıcının Geri / İleri butonlarına basıldığında içeriği güncelle
+  window.addEventListener('popstate', blogIceriginiYukle);
+
+  // "Devamını Oku" linklerine tıklandığında URL'i manuel güncelleyip içeriği anında değiştir
+  document.addEventListener('click', function (e) {
+    const readBtn = e.target.closest('a.blog-read');
+    if (readBtn && readBtn.getAttribute('href').includes('blog-detail.html')) {
+      e.preventDefault(); // Varsayılan sayfa yenilemesini engelle
+      const targetUrl = readBtn.getAttribute('href');
+      
+      // Adres çubuğunu yenilemeden güncelle
+      history.pushState(null, '', targetUrl);
+      
+      // İçeriği ve başlıkları anında yükle
+      blogIceriginiYukle();
+    }
+  });
+</script>
+</body>
+</html>
+
+</body>
+</html>
