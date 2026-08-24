@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Ana Sayfa -->
   <url>
     <loc>https://www.tunahankilicaslan.com.tr/</loc>
@@ -8,7 +8,7 @@
     <priority>1.0</priority>
   </url>
 
-  <!-- İkinci HTML Sayfanız / Blog Sayfanız -->
+  <!-- Blog Detay -->
   <url>
     <loc>https://www.tunahankilicaslan.com.tr/blog-detail.html</loc>
     <lastmod>2026-08-24</lastmod>
