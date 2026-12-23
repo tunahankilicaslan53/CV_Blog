@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>YBS Yazılır mı? İşte Bölümü Bitirmeden Dürüst Düşüncelerim — Tunahan Kılıçaslan</title>
-<meta name="description" content="Subnet maskeleri ve CIDR mantığını nasıl kavradığımı anlattığım kişisel bir yazı." />
+<meta name="description" content="YBS hakkında bölüm tanıtımlarında pek göremeyeceğiniz dürüst değerlendirmeler." />
 
 <!-- Open Graph / Sosyal Medya (WhatsApp, LinkedIn, Twitter/X Önizlemeleri) -->
   <meta property="og:type" content="website" />
@@ -69,7 +69,7 @@
       <span>Tunahan Kılıçaslan</span>
       <span class="dot-sep"></span>
       <!-- id="headerDate" ekledik -->
-      <span id="headerDate">12 Temmuz 2026</span>
+      <span id="headerDate">26 Temmuz 2026</span>
       <span class="dot-sep"></span>
       <!-- id="headerReadTime" ekledik -->
       <span id="headerReadTime">6 dk okuma</span>
@@ -255,7 +255,7 @@ Sonra okula gidiyorsunuz ve o iki cafenin, küçücük bir kampüsün içerisind
         title: 'YBS Yazılır mı? İşte Bölümü Bitirmeden Dürüst Düşüncelerim',
         tag: 'Üniversite & Eğitim',
         tagClass: 'tag tag--cyan',
-        date: '12 Temmuz 2026',
+        date: '26 Temmuz 2026',
         readTime: '2 dk okuma',
         desc: 'YBS hakkında bölüm tanıtımlarında pek göremeyeceğiniz dürüst değerlendirmeler.',
         lead: 'Şunu unutmayınki ben bu konuda uzman/bilirkişi değilim. Yalnızca bugüne kadar hem okul hayatında hem de staj/iş hayatından edindiğim tecrübe ve network ile kendi gözlemime dayalı görüşleri paylaşıyorum. İlerde fikirlerim değişirse burdaki soruların cevapları da güncellenecektir.'
@@ -265,7 +265,7 @@ Sonra okula gidiyorsunuz ve o iki cafenin, küçücük bir kampüsün içerisind
         title: 'YBS için Üniversite Tercihi',
         tag: 'Üniversite & Eğitim',
         tagClass: 'tag tag--cyan',
-        date: '28 Haziran 2026',
+        date: '10 Ağustos 2026',
         readTime: '4 dk okuma',
         desc: 'YBS için okul seçerken nelere dikkat etmen gerektiğine dair tavsiyelerim.',
         lead: 'Okul tanıtımlarında göremeyeceğiniz kişisel deneyimlerime dayanan değerlendirmelerim.'
@@ -275,7 +275,7 @@ Sonra okula gidiyorsunuz ve o iki cafenin, küçücük bir kampüsün içerisind
         title: 'Torpilsiz Staj Bulmak Neden Bu Kadar Zor ?',
         tag: 'Staj',
         tagClass: 'tag tag--violet',
-        date: '15 Haziran 2026',
+        date: '15 Ağustos 2026',
         readTime: '4 dk okuma',
         desc: 'Staj arama sürecine ilişkin deneyimlerime dayanan değerlendirmelerim.',
         lead: 'Staj arama sürecine ilişkin deneyimlerime dayanan değerlendirmelerim.'
@@ -315,6 +315,9 @@ Sonra okula gidiyorsunuz ve o iki cafenin, küçücük bir kampüsün içerisind
     if (dateEl) dateEl.textContent = bilgi.date;
     if (readTimeEl) readTimeEl.textContent = bilgi.readTime;
     if (leadEl) leadEl.textContent = bilgi.lead;
+
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute('content', bilgi.desc);
 
     // 5. İÇİNDEKİLER KISMINI SADECE AÇIK OLAN YAZIYA GÖRE GÜNCELLE
     const tocList = document.getElementById('toc-list') || document.querySelector('.toc-list');
